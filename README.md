@@ -34,7 +34,7 @@ The examples target scikit-learn 1.8.0. Some scripts are sequential code fragmen
 ## Repository contents
 
 - `README.md`: this guide.
-- `Volume02_Complete_Resources.zip`: encrypted companion archive (upload pending until the file appears in the repository).
+- `Volume02_Complete_Resources.zip`: encrypted companion archive.
 
 ## Usage and feedback
 
